@@ -1,2 +1,3 @@
-# my_important_note
-My Important note while I am studying 
+# My Important Question or any other note
+
+# When I am studing a Programming Language.
